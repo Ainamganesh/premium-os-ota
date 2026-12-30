@@ -1,16 +1,17 @@
 {
   "appId": "com.aistudio.gravityos.qmvxkp",
-  "versionCode": 5,
-  "versionName": "2.3.0",
+  "versionCode": 6,
+  "versionName": "2.4.0",
   "releaseDate": "2026-12-30",
   "minSupportedVersionCode": 5,
   "mandatory": false,
-  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v2.3.0/PremiumOS-v2.3.0.apk",
-  "sizeBytes": 24138753,
-  "sha256": "963a21a69b5c3fb4a9261fbb79398e07322fffc9534c2d6c06c3efd7130514de",
+  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v2.4.0/PremiumOS-v2.4.0.apk",
+  "sizeBytes": 4625130,
+  "sha256": "4033bac14cd603fb93e73e07a89f63ea331a3ad7743bedbeb366b009fdcb45fe",
   "changelog": [
-    "Private Banking Navy + Gold & Liquid Glass UI redesign",
-    "Removed 27 spinning neon borders for smoother battery life",
-    "Built-in Two-Layer OTA auto-updater (zero data loss)"
+    "R8 code shrinking + WebP wallpapers (massively smaller & faster APK)",
+    "Removed 2.55 MB dead JPGs, 2,200-line dead screen & legacy bloat",
+    "Zero GPU blur lag & ACTION_TIME_TICK battery-friendly clocks",
+    "Added Baseline ProfileInstaller for faster cold launch"
   ]
 }

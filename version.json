@@ -1,0 +1,16 @@
+{
+  "appId": "com.aistudio.gravityos.qmvxkp",
+  "versionCode": 5,
+  "versionName": "2.3.0",
+  "releaseDate": "2026-12-30",
+  "minSupportedVersionCode": 5,
+  "mandatory": false,
+  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v2.3.0/PremiumOS-v2.3.0.apk",
+  "sizeBytes": 24138753,
+  "sha256": "963a21a69b5c3fb4a9261fbb79398e07322fffc9534c2d6c06c3efd7130514de",
+  "changelog": [
+    "Private Banking Navy + Gold & Liquid Glass UI redesign",
+    "Removed 27 spinning neon borders for smoother battery life",
+    "Built-in Two-Layer OTA auto-updater (zero data loss)"
+  ]
+}

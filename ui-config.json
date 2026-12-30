@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "neonGlowEnabled": false,
+  "cardCornerRadiusDp": 22,
+  "accentLightHex": "#0F3D5E",
+  "accentGoldHex": "#C59B27",
+  "accentDarkHex": "#D4AF37",
+  "dockPhoneHex": "#16A34A",
+  "dockMessagesHex": "#2563EB",
+  "bannerTextTe": ""
+}

@@ -1,18 +1,17 @@
 {
   "appId": "com.aistudio.gravityos.qmvxkp",
-  "versionCode": 9,
-  "versionName": "3.1.0",
+  "versionCode": 10,
+  "versionName": "3.1.1",
   "releaseDate": "2027-01-01",
   "minSupportedVersionCode": 5,
   "mandatory": false,
-  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.1.0/PremiumOS-v3.1.0.apk",
+  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.1.1/PremiumOS-v3.1.1.apk",
   "sizeBytes": 4628575,
-  "sha256": "3c016dd249522692566767c733102c9147955fbda1dc98defe2f8e3e95a8d7f9",
+  "sha256": "3a9ca6e2651d77c6fbaa78211a604c6f320c649c4c6b1f5bc74c9aea63e119aa",
   "changelog": [
-    "v3.1.0 Notification Bar, Dynamic Island & Minimal Home Upgrade: Compact idle Island hugging the punch-hole camera with subtle hairline rim",
-    "Zero clock/battery overlap: smooth auto-fade on wide Island alerts + outside-tap & Back dismiss + expanded camera clearance",
-    "Fixed Charging pill spacing bug (now shows live %), Control Center Bluetooth live state, and status bar ink on dark/photo wallpapers",
-    "Redesigned System Notification Shade monitor cards with Obsidian-Navy Gold border, monochrome status bar icon, rounded status pills & ripple CTAs",
-    "Removed Commute Cockpit (Page 3 Travel & Smart Home Deck) for a cleaner, faster 2-page Home launcher"
+    "v3.1.1 OTA UX & Reliability Fix: Pinned Software Updates (OTA) & Check Updates card right at the very top of Premium OS Hub (no scrolling!)",
+    "Added cache-busting query param on raw.githubusercontent.com checks so new releases appear instantly without 5-min Varnish delay",
+    "Hardened APK installer intent with ClipData + CLEAR_TOP for Xiaomi/MIUI compatibility and auto-refresh on permission return",
+    "Includes all v3.1.0 Notification Bar, Dynamic Island & 2-page minimal Home upgrades"
   ]
 }

@@ -1,17 +1,18 @@
 {
   "appId": "com.aistudio.gravityos.qmvxkp",
-  "versionCode": 8,
-  "versionName": "3.0.0",
+  "versionCode": 9,
+  "versionName": "3.1.0",
   "releaseDate": "2027-01-01",
   "minSupportedVersionCode": 5,
   "mandatory": false,
-  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.0.0/PremiumOS-v3.0.0.apk",
-  "sizeBytes": 4641510,
-  "sha256": "f5f8ef09b8a74eba38d6ce32a4b68efce1a0ae8f5993b622768d2b140471205f",
+  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.1.0/PremiumOS-v3.1.0.apk",
+  "sizeBytes": 4628575,
+  "sha256": "3c016dd249522692566767c733102c9147955fbda1dc98defe2f8e3e95a8d7f9",
   "changelog": [
-    "Major v3.0.0 Visual Overhaul: True Bright White Bento (Light) & OLED Gold (Dark)",
-    "Eliminated all 165+ dark-locked card surfaces in Light Mode with auto-contrast safeguard",
-    "New Editorial Left-Aligned Home Clock + Unified Frosted Quick Action Capsule + Floating Pill Dock",
-    "New Royal Navy Hero Indian Bank OD Treasury Card on Today Hub Bento Grid"
+    "v3.1.0 Notification Bar, Dynamic Island & Minimal Home Upgrade: Compact idle Island hugging the punch-hole camera with subtle hairline rim",
+    "Zero clock/battery overlap: smooth auto-fade on wide Island alerts + outside-tap & Back dismiss + expanded camera clearance",
+    "Fixed Charging pill spacing bug (now shows live %), Control Center Bluetooth live state, and status bar ink on dark/photo wallpapers",
+    "Redesigned System Notification Shade monitor cards with Obsidian-Navy Gold border, monochrome status bar icon, rounded status pills & ripple CTAs",
+    "Removed Commute Cockpit (Page 3 Travel & Smart Home Deck) for a cleaner, faster 2-page Home launcher"
   ]
 }

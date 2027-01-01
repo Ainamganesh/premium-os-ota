@@ -1,17 +1,17 @@
 {
   "appId": "com.aistudio.gravityos.qmvxkp",
-  "versionCode": 7,
-  "versionName": "2.5.0",
-  "releaseDate": "2026-12-30",
+  "versionCode": 8,
+  "versionName": "3.0.0",
+  "releaseDate": "2027-01-01",
   "minSupportedVersionCode": 5,
   "mandatory": false,
-  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v2.5.0/PremiumOS-v2.5.0.apk",
-  "sizeBytes": 4625126,
-  "sha256": "e1d8302819c7b11b46d8111f1c89ac7b375d816a2d71607454512e134b43bd52",
+  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.0.0/PremiumOS-v3.0.0.apk",
+  "sizeBytes": 4641510,
+  "sha256": "f5f8ef09b8a74eba38d6ce32a4b68efce1a0ae8f5993b622768d2b140471205f",
   "changelog": [
-    "Phone Dialer, Messages & In-Call screens upgraded to Navy + Gold Liquid Glass",
-    "Crisp Outfit tabular digits (keypad/timer) & Noto Sans Telugu (names/SMS)",
-    "Unified light/dark semantic tokens across all communication screens",
-    "Fixed deprecated CallMerge icon warning; ultra-light R8 OTA (~4.4 MB)"
+    "Major v3.0.0 Visual Overhaul: True Bright White Bento (Light) & OLED Gold (Dark)",
+    "Eliminated all 165+ dark-locked card surfaces in Light Mode with auto-contrast safeguard",
+    "New Editorial Left-Aligned Home Clock + Unified Frosted Quick Action Capsule + Floating Pill Dock",
+    "New Royal Navy Hero Indian Bank OD Treasury Card on Today Hub Bento Grid"
   ]
 }

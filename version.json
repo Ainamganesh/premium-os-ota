@@ -1,17 +1,17 @@
 {
   "appId": "com.aistudio.gravityos.qmvxkp",
-  "versionCode": 11,
-  "versionName": "3.2.0",
+  "versionCode": 14,
+  "versionName": "3.5.0",
   "releaseDate": "2027-01-01",
   "minSupportedVersionCode": 5,
   "mandatory": false,
-  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.2.0/PremiumOS-v3.2.0.apk",
-  "sizeBytes": 4508430,
-  "sha256": "b042af94ca31f18c8b0cb41883d7b72b23cd3efd653b5d9f73a117cb6539d262",
+  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.5.0/PremiumOS-v3.5.0.apk",
+  "sizeBytes": 4525154,
+  "sha256": "e6d88dc9130fe73ef0c65ec042e665543654911cbd6b71931ac0b04ba90a0245",
   "changelog": [
-    "v3.2.0 Executive Brand & Modern Polish: Brand-new Midnight-Navy + Champagne Gold Hex-Crest 'P' Vector Adaptive Logo (fixed Android 13+ monochrome icon too!)",
-    "App Drawer cleaned: removed Recent Apps strip & dead MostUsed card, added live app count pill, fixed Dark/Light contrast & hidden-app filter bugs",
-    "Calculator modernized to Navy + Gold Liquid Glass with tabular numerals; fixed digit-after-equals, toggleSign on expressions & overflow bugs",
-    "Added WCAG contrast & safety regression unit tests (LauncherPolishAndSafetyTest) + pinned OTA Update card at top of Hub"
+    "v3.5.0 Home Categories Full Control & Fix: Fixed NO-OP delete/rename/edit bugs on auto-generated Home category folders (mode_home_* / mode_bank_* now materialize & hide persistently!)",
+    "Added 1-tap Customize Categories sheet right on Home (Show/Hide entire row, Rename, Edit Apps, Remove individual category, + New Folder & Reset Defaults)",
+    "Fixed folder tap UX: tapping a category opens the folder directly (apps + Edit + Rename + Remove) instead of launching a hidden first app",
+    "Includes ALL v3.4.0 Notification Bar Pro, v3.3.0 Telugu Daily Quote + Smart Orbs card & v3.2.0 Executive Hex-Crest Logo upgrades"
   ]
 }

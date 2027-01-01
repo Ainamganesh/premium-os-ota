@@ -1,17 +1,17 @@
 {
   "appId": "com.aistudio.gravityos.qmvxkp",
-  "versionCode": 10,
-  "versionName": "3.1.1",
+  "versionCode": 11,
+  "versionName": "3.2.0",
   "releaseDate": "2027-01-01",
   "minSupportedVersionCode": 5,
   "mandatory": false,
-  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.1.1/PremiumOS-v3.1.1.apk",
-  "sizeBytes": 4628575,
-  "sha256": "3a9ca6e2651d77c6fbaa78211a604c6f320c649c4c6b1f5bc74c9aea63e119aa",
+  "apkUrl": "https://github.com/Ainamganesh/premium-os-ota/releases/download/v3.2.0/PremiumOS-v3.2.0.apk",
+  "sizeBytes": 4508430,
+  "sha256": "b042af94ca31f18c8b0cb41883d7b72b23cd3efd653b5d9f73a117cb6539d262",
   "changelog": [
-    "v3.1.1 OTA UX & Reliability Fix: Pinned Software Updates (OTA) & Check Updates card right at the very top of Premium OS Hub (no scrolling!)",
-    "Added cache-busting query param on raw.githubusercontent.com checks so new releases appear instantly without 5-min Varnish delay",
-    "Hardened APK installer intent with ClipData + CLEAR_TOP for Xiaomi/MIUI compatibility and auto-refresh on permission return",
-    "Includes all v3.1.0 Notification Bar, Dynamic Island & 2-page minimal Home upgrades"
+    "v3.2.0 Executive Brand & Modern Polish: Brand-new Midnight-Navy + Champagne Gold Hex-Crest 'P' Vector Adaptive Logo (fixed Android 13+ monochrome icon too!)",
+    "App Drawer cleaned: removed Recent Apps strip & dead MostUsed card, added live app count pill, fixed Dark/Light contrast & hidden-app filter bugs",
+    "Calculator modernized to Navy + Gold Liquid Glass with tabular numerals; fixed digit-after-equals, toggleSign on expressions & overflow bugs",
+    "Added WCAG contrast & safety regression unit tests (LauncherPolishAndSafetyTest) + pinned OTA Update card at top of Hub"
   ]
 }

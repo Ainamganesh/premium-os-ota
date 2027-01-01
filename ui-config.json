@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "configVersion": 1,
+  "configVersion": 2,
   "neonGlowEnabled": false,
-  "cardCornerRadiusDp": 22,
+  "cardCornerRadiusDp": 24,
   "accentLightHex": "#0F3D5E",
-  "accentGoldHex": "#C59B27",
+  "accentGoldHex": "#B8860B",
   "accentDarkHex": "#D4AF37",
   "dockPhoneHex": "#16A34A",
   "dockMessagesHex": "#2563EB",
